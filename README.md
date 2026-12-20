@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(max-width: 540px)" srcset="./assets/workspace-mobile.svg">
-    <img src="./assets/workspace.svg" width="100%" alt="Nimesh Cheedella · Full-stack developer in Chennai, India. A pixel art desk with a code editor, a terminal and a cat by the window.">
+    <source media="(max-width: 540px)" srcset="./assets/developer-mobile.svg">
+    <img src="./assets/developer.svg" width="100%" alt="Nimesh Cheedella · Developer. A pixel art desk with a code editor, a terminal and a cat by the window.">
   </picture>
 </p>
 
